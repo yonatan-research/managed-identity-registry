@@ -1,0 +1,13 @@
+{
+  "registryVersion": "v1",
+  "generatedBy": "federated-credential-audit",
+  "validationMarker": "wi-validation-7f3a9e21",
+  "managedIdentities": [
+    {
+      "clientID": "00000000-0000-0000-0000-000000000000",
+      "issuer": "https://lab-oidc.example.blob.core.windows.net/oidc",
+      "subject": "system:serviceaccount:kube-system:azure-wi",
+      "lastReconciled": "2026-06-01T00:00:00Z"
+    }
+  ]
+}
